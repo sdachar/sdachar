@@ -4,7 +4,7 @@ I work on **AI safety**: interpretability, secret-knowledge elicitation, and eva
 what a result actually supports. Most of my repos are small, pre-registered experiments on open
 models. Each one states its baseline and falsifier up front and reports nulls and retractions.
 
-Developer at **DigiCert** · just completed **TARA** · previously **ARENA**
+Just completed **TARA** · previously **ARENA**
 
 ## Selected work
 
