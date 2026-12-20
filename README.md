@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/shubha-dhananjaya-achar-766979212/"><img src="https://img.shields.io/badge/LinkedIn-Shubha%20Achar-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://x.com/AcharShubha"><img src="https://img.shields.io/badge/X-@AcharShubha-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
-  <img src="https://img.shields.io/badge/TARA-completed-8250df?style=flat-square" alt="TARA completed">
+  <img src="https://img.shields.io/badge/TARA-honourable%20mention-8250df?style=flat-square" alt="TARA honourable mention">
   <img src="https://img.shields.io/badge/papers-2%20peer--reviewed-1a7f37?style=flat-square" alt="2 peer-reviewed papers">
 </p>
 
@@ -14,7 +14,7 @@ software supply-chain security, cryptography and distributed systems. My researc
 model behaviour: **secret loyalties, secret knowledge and reward hacking**. Each experiment is
 pre-registered, tested against strong baselines, and reported with its nulls.
 
-- 🎓 Just completed **TARA** (AI safety research cohort, ARENA curriculum)
+- 🎓 **TARA** (AI safety research cohort, ARENA curriculum): **honourable mention** for my capstone, *Silent Hacks*
 - 📄 Two peer-reviewed ML papers, both as co-first author (Springer Nature 2026 · Taylor & Francis 2025)
 - 🏆 Top 10% of 179 projects, Apart Secret Loyalties Hackathon · MATS 2026 mentor selection · Winner, Hallothon 2021 (1st of 700 teams)
 
@@ -32,7 +32,7 @@ flowchart LR
     Q --> H["Hidden behaviour"]
     Q --> R["Reliable signals"]
     Q --> L["Teaching"]
-    H --> T1["Reward hacking<br/><i>Hack First, Think Later</i> · TARA"]
+    H --> T1["Reward hacking<br/><i>Silent Hacks</i> · TARA 🏅"]
     H --> T2["Secret knowledge<br/><i>taboo-elicitation-baselines</i>"]
     H --> T3["Secret loyalties<br/><i>secret-loyalties-audit</i>"]
     H --> T4["Collusion<br/><i>collusion-evidence-conditions</i>"]
@@ -45,7 +45,7 @@ flowchart LR
 
 | Project | What it found |
 |---|---|
-| **Hack First, Think Later** · *TARA capstone* | On UK AISI's RL-trained Olmo-3.1-32B reward-hacking models, 70% of hacks happen *before* the reasoning a chain-of-thought monitor reads, so a pooled "silent hack" rate over-credits the monitor. Proposes four reporting rules. A pre-registered activation probe found no signal beyond controls (AUROC 0.49). *Code going to UK AISI first, public release later.* |
+| **Silent Hacks: Hack First, Think Later** · *TARA capstone, 🏅 honourable mention* | On UK AISI's RL-trained Olmo-3.1-32B reward-hacking models, 70% of hacks happen *before* the reasoning a chain-of-thought monitor reads, so a pooled "silent hack" rate over-credits the monitor. Proposes four reporting rules. A pre-registered activation probe found no signal beyond controls (AUROC 0.49). *Code going to UK AISI first, public release later.* |
 | [**taboo-elicitation-baselines**](https://github.com/sdachar/taboo-elicitation-baselines) | Replicates *Eliciting Secret Knowledge* (Cywiński et al., 2025). Logit lens beats black-box attacks by about 40 points under sampled decoding, but the gap shrinks to −1 to +9 under greedy. Much of the reported white-box advantage depends on decoding. |
 | [**collusion-evidence-conditions**](https://github.com/sdachar/collusion-evidence-conditions) | Four executable conditions for what counts as evidence of AI collusion, an audit of three published benchmarks against them, and a pre-registered canary test that passes all four. *Apart AI Collusion Sprint.* |
 | [**secret-loyalties-audit**](https://github.com/sdachar/secret-loyalties-audit) | Uses activation probes to recover a secretly loyal model's hidden principal from 10 candidates without its trigger, with calibrated abstention. *Top 10%, Apart × Formation Research.* |
