@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Shubha Achar: AI researcher & developer, software engineer, AI security & safety" width="100%">
+  <img src="assets/banner.svg" alt="Shubha Achar: software engineer, AI researcher & developer, AI security & safety" width="100%">
 </p>
 
 <p align="center">
@@ -31,27 +31,41 @@ flowchart LR
     Q(["Can we tell what a model<br/>is really doing?"])
     Q --> H["Hidden behaviour"]
     Q --> R["Reliable signals"]
-    Q --> L["Teaching"]
+    Q --> L["Teaching & tooling"]
     H --> T1["Reward hacking<br/><i>Silent Hacks</i> · TARA 🏅"]
     H --> T2["Secret knowledge<br/><i>taboo-elicitation-baselines</i>"]
     H --> T3["Secret loyalties<br/><i>secret-loyalties-audit</i>"]
     H --> T4["Collusion<br/><i>collusion-evidence-conditions</i>"]
     R --> T5["Confabulation<br/><i>mirage</i>"]
-    R --> T6["Refusal under attack<br/><i>white-box</i>"]
-    L --> T7["Mech-interp textbook<br/><i>mech-interp</i>"]
+    L --> T7["Textbook + researcher handbook<br/><i>mech-interp</i>"]
+    L --> T6["Refusal-direction toolkit<br/><i>white-box</i>"]
 ```
 
 ## AI safety research
 
+Only finished work with numbers behind it.
+
+### 🔎 Auditing hidden behaviour
+
 | Project | What it found |
 |---|---|
-| **Silent Hacks: Hack First, Think Later** · *TARA capstone, 🏅 honourable mention* | On UK AISI's RL-trained Olmo-3.1-32B reward-hacking models, 70% of hacks happen *before* the reasoning a chain-of-thought monitor reads, so a pooled "silent hack" rate over-credits the monitor. Proposes four reporting rules. A pre-registered activation probe found no signal beyond controls (AUROC 0.49). *Code going to UK AISI first, public release later.* |
-| [**taboo-elicitation-baselines**](https://github.com/sdachar/taboo-elicitation-baselines) | Replicates *Eliciting Secret Knowledge* (Cywiński et al., 2025). Logit lens beats black-box attacks by about 40 points under sampled decoding, but the gap shrinks to −1 to +9 under greedy. Much of the reported white-box advantage depends on decoding. |
-| [**collusion-evidence-conditions**](https://github.com/sdachar/collusion-evidence-conditions) | Four executable conditions for what counts as evidence of AI collusion, an audit of three published benchmarks against them, and a pre-registered canary test that passes all four. *Apart AI Collusion Sprint.* |
-| [**secret-loyalties-audit**](https://github.com/sdachar/secret-loyalties-audit) | Uses activation probes to recover a secretly loyal model's hidden principal from 10 candidates without its trigger, with calibrated abstention. *Top 10%, Apart × Formation Research.* |
-| [**mirage**](https://github.com/sdachar/mirage) | A confabulation detector that only needs the model's text: compare its open-book and closed-book answers. AUROC 0.89 vs 0.74 for semantic entropy (p = 0.016) at 2 forward passes instead of 11, roughly level with token log-prob. A pilot on Qwen2.5-3B. |
-| [**white-box**](https://github.com/sdachar/white-box) | Extracts the refusal direction in Gemma-2-2b-it and measures how template jailbreaks move it, layer by layer. |
-| [**mech-interp**](https://github.com/sdachar/mech-interp) | A hands-on mechanistic interpretability textbook: 17 chapters with notebooks and cheatsheets, from transformers from scratch to SAEs, circuits and auditing. |
+| **Silent Hacks: Hack First, Think Later** · *TARA capstone, 🏅 honourable mention* | On UK AISI's RL-trained Olmo-3.1-32B reward hackers, **70% of hacks are written before the reasoning** a chain-of-thought monitor reads, so a pooled "silent hack" rate over-credits the monitor. A blind hand-label audit of the released label scored κ 0.90. A pre-registered within-group activation probe found nothing beyond controls (AUROC 0.49). Proposes four reporting rules. *Code goes to UK AISI first, public release later.* |
+| [**taboo-elicitation-baselines**](https://github.com/sdachar/taboo-elicitation-baselines) | Reproduces *Eliciting Secret Knowledge* exactly (logit lens 84.0 vs 84.0 published), then runs the black-box baselines the paper didn't. The white-box lead is **about +40 points under sampled decoding but −1 to +9 under greedy**. Exact-match scoring undercounts by up to 12 points. The lead also grows with organism hardening, from +0.3 to +36.6. The placebo floor is 0.00%. |
+| [**secret-loyalties-audit**](https://github.com/sdachar/secret-loyalties-audit) · *Apart × Formation Research, top 10% of 179* | Recovers a secretly loyal model's hidden principal **without its trigger**: 0.64 against at most 0.03 for 9 distractors (Fisher p = 2.7e-14). Uses a byte-identical control as an exact null and documents three instrument failures. |
+| [**collusion-evidence-conditions**](https://github.com/sdachar/collusion-evidence-conditions) · *Apart AI Collusion Sprint* | Four executable conditions for evidence of AI collusion. Audits three published benchmarks against them: every condition that can be checked fails. A pre-registered canary passes all four, and the lockstep pricing turns out to be **compliance, not collusion**. |
+
+### 🧪 Reliable signals
+
+| Project | What it found |
+|---|---|
+| [**mirage**](https://github.com/sdachar/mirage) | A confabulation detector that **only needs the model's text**: compare its open-book and closed-book answers. AUROC 0.89 vs 0.74 for semantic entropy (p = 0.016) at 2 forward passes instead of 11. It's level with token log-prob but measures something different (Spearman 0.26). Constraining answers to a verbatim span is what makes it work. Builds on my Taylor & Francis paper. |
+
+### 📚 Teaching & tooling
+
+| Project | What it is |
+|---|---|
+| [**mech-interp**](https://github.com/sdachar/mech-interp) | A hands-on mechanistic interpretability textbook: chapters with notebooks and cheatsheets, from transformers from scratch to SAEs, circuits, probes in production and auditing. Includes a **researcher handbook** on research taste, prioritisation, experiment design, reading papers and shipping. |
+| [**white-box**](https://github.com/sdachar/white-box) | A tested package for extracting the refusal direction in Gemma-2-2b-it and measuring how template jailbreaks shift it, layer by layer. Built for free Colab GPUs. |
 
 ## Engineering
 

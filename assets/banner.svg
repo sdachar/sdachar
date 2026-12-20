@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Shubha Achar: AI researcher and developer, software engineer, AI security and safety">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Shubha Achar: software engineer, AI researcher and developer, AI security and safety">
   <style>
     .bg{fill:#f6f8fa}.fg{fill:#1f2328}.mute{fill:#59636e}.ln{stroke:#d0d7de}.acc{fill:#0969da}.acc2{fill:#8250df}.accs{stroke:#0969da}.acc2s{stroke:#8250df}
     @media (prefers-color-scheme: dark){.bg{fill:#0d1117}.fg{fill:#e6edf3}.mute{fill:#9198a1}.ln{stroke:#30363d}.acc{fill:#4493f8}.acc2{fill:#ab7df8}.accs{stroke:#4493f8}.acc2s{stroke:#ab7df8}}
@@ -15,17 +15,18 @@
       <line x1="140" y1="20" x2="260" y2="75"/><line x1="140" y1="110" x2="260" y2="75"/><line x1="140" y1="200" x2="260" y2="75"/>
       <line x1="140" y1="20" x2="260" y2="155"/><line x1="140" y1="110" x2="260" y2="155"/><line x1="140" y1="200" x2="260" y2="155"/>
     </g>
-    <line class="accs" x1="140" y1="110" x2="300" y2="215" stroke-dasharray="4 4"/>
-    <rect class="acc2s" x="300" y="200" width="44" height="28" rx="6"/>
-    <text class="mono acc2" x="322" y="219" font-size="12" text-anchor="middle" stroke="none">probe</text>
   </g>
   <g transform="translate(830,40)">
     <circle class="mute" cx="20" cy="40" r="7"/><circle class="mute" cx="20" cy="110" r="7"/><circle class="mute" cx="20" cy="180" r="7"/>
-    <circle class="mute" cx="140" cy="20" r="9"/><circle class="acc" cx="140" cy="110" r="11"/><circle class="mute" cx="140" cy="200" r="9"/>
+    <circle class="mute" cx="140" cy="20" r="9"/><circle class="acc" cx="140" cy="110" r="11"/></g>
+  <g transform="translate(830,40)" fill="none" stroke-width="1.5">
+    <circle class="accs" cx="140" cy="110" r="22" opacity="0.55"/>
+    <circle class="accs" cx="140" cy="110" r="34" opacity="0.25"/>
+    <circle class="acc2s" cx="140" cy="110" r="46" opacity="0.18" stroke-dasharray="3 5"/><circle class="mute" cx="140" cy="200" r="9"/>
     <circle class="mute" cx="260" cy="75" r="7"/><circle class="mute" cx="260" cy="155" r="7"/>
   </g>
   <text class="fg" x="64" y="118" font-size="52" font-weight="700">Shubha Achar</text>
-  <text class="mute" x="66" y="160" font-size="22">AI researcher &amp; developer · software engineer · AI security &amp; safety</text>
+  <text class="mute" x="66" y="160" font-size="22">Software engineer · AI researcher &amp; developer · AI security &amp; safety</text>
   <text class="mono acc" x="66" y="212" font-size="16">interpretability · reward hacking · secret loyalties</text>
   <text class="mono acc2" x="66" y="240" font-size="16">cryptography &amp; PKI · supply-chain security · system design</text>
 </svg>
