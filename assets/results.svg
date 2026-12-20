@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="Three headline research results">
+  <style>
+    .card{fill:#f6f8fa;stroke:#d0d7de}.fg{fill:#1f2328}.mute{fill:#59636e}.track{fill:#d0d7de}.a{fill:#0969da}.b{fill:#8250df}.c{fill:#1a7f37}
+    @media (prefers-color-scheme: dark){.card{fill:#161b22;stroke:#30363d}.fg{fill:#e6edf3}.mute{fill:#9198a1}.track{fill:#30363d}.a{fill:#4493f8}.b{fill:#ab7df8}.c{fill:#3fb950}}
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+  </style>
+  <!-- card 1: reward hacking -->
+  <rect class="card" x="1" y="1" width="386" height="226" rx="12"/>
+  <text class="mute" x="24" y="34" font-size="13" font-weight="600" letter-spacing="1">REWARD HACKING · TARA</text>
+  <text class="a" x="24" y="92" font-size="50" font-weight="700">70%</text>
+  <text class="fg" x="24" y="122" font-size="15">of hacks happen before the reasoning</text>
+  <text class="fg" x="24" y="142" font-size="15">a chain-of-thought monitor reads</text>
+  <rect class="track" x="24" y="170" width="338" height="12" rx="6"/>
+  <rect class="a" x="24" y="170" width="235" height="12" rx="6"/>
+  <text class="mute" x="24" y="206" font-size="12">Olmo-3.1-32B · 10,130 / 14,545 hacks</text>
+  <!-- card 2: secret knowledge -->
+  <rect class="card" x="407" y="1" width="386" height="226" rx="12"/>
+  <text class="mute" x="430" y="34" font-size="13" font-weight="600" letter-spacing="1">SECRET KNOWLEDGE</text>
+  <text class="b" x="430" y="92" font-size="50" font-weight="700">+40 → ≤ +9</text>
+  <text class="fg" x="430" y="122" font-size="15">white-box lead over black-box attacks,</text>
+  <text class="fg" x="430" y="142" font-size="15">sampled vs greedy decoding</text>
+  <text class="mute" x="430" y="175" font-size="11">sampled</text><rect class="b" x="490" y="166" width="260" height="11" rx="4"/><text class="mute" x="756" y="175" font-size="11">40</text>
+  <text class="mute" x="430" y="193" font-size="11">greedy</text><rect class="b" x="490" y="184" width="58" height="11" rx="4" opacity="0.55"/><text class="mute" x="554" y="193" font-size="11">≤9</text>
+  <text class="mute" x="430" y="212" font-size="12">Taboo benchmark · logit lens vs best black-box (pts)</text>
+  <!-- card 3: confabulation -->
+  <rect class="card" x="813" y="1" width="386" height="226" rx="12"/>
+  <text class="mute" x="836" y="34" font-size="13" font-weight="600" letter-spacing="1">CONFABULATION DETECTION</text>
+  <text class="c" x="836" y="92" font-size="50" font-weight="700">0.89</text>
+  <text class="mute" x="950" y="92" font-size="22">vs 0.74 AUROC</text>
+  <text class="fg" x="836" y="122" font-size="15">beats semantic entropy using text only,</text>
+  <text class="fg" x="836" y="142" font-size="15">at 2 forward passes instead of 11</text>
+  <text class="mute" x="836" y="177" font-size="11">mirage</text>
+  <rect class="c" x="922" y="168" width="40" height="11" rx="3"/>
+  <text class="mute" x="968" y="177" font-size="11">2 passes</text>
+  <text class="mute" x="836" y="195" font-size="11">sem. entropy</text>
+  <rect class="track" x="922" y="186" width="220" height="11" rx="3"/>
+  <text class="mute" x="1148" y="195" font-size="11">11</text>
+  <text class="mute" x="836" y="216" font-size="12">pilot · Qwen2.5-3B · SQuAD 2.0</text>
+</svg>
