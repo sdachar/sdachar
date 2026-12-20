@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Shubha Achar: software engineer, AI security & safety, applied AI" width="100%">
+  <img src="assets/banner.svg" alt="Shubha Achar: AI researcher & developer, software engineer, AI security & safety" width="100%">
 </p>
 
 <p align="center">
